@@ -1,6 +1,6 @@
-# Mo Alhayek
+# Mo
 
-Senior software engineer in Las Vegas. Six years building payment systems under PCI standards: API platforms, partner integrations, Apple Pay and Google Pay.
+AI & software engineer in Las Vegas Nevada
 
 ## Things you can try
 
